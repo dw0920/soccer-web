@@ -1,0 +1,31 @@
+.goal-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.goal-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 20px 0;
+}
+
+.goal-row {
+  display: flex;
+  gap: 6px;
+}
+
+.goal-cell {
+  width: 80px;
+  height: 80px;
+  background-color: #f3f4f6;
+  border: 2px solid #9ca3af;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.goal-cell.active {
+  background-color: #3182f6; /* 선택된 칸 */
+}

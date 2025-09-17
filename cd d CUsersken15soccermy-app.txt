@@ -1,0 +1,2 @@
+cd /d C:\Users\ken15\soccer\my-app
+npm start
